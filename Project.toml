@@ -1,0 +1,12 @@
+name = "NumericalMethods"
+uuid = "4673e58e-ebae-4bc9-93f8-2f73e01e4061"
+authors = ["cmacwill1 <charles.macwilliams@gmail.com>"]
+version = "0.0.1"
+
+[deps]
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+
+[compat]
+DataFrames = "1.8.1"
+LinearAlgebra = "1.11.0"
